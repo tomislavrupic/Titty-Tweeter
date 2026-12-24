@@ -5,7 +5,8 @@ const characters = {
   neon: ['NEON / ELECTRIC SILK', 'Bright sheen. Wider highs. Pink confidence.'],
   americana: ['AMERICANA / EAGLE MODE', 'One POWER knob. High lift and selective 10 kHz de-essing.'],
   mint: ['MINT / FRESH START', 'Focused 10 kHz cleanup. Fresh perspective.'],
-  selene: ['SELENE / MIDNIGHT LACE', 'Focused 10 kHz hiss control. A little air. Full goth.']
+  selene: ['SELENE / MIDNIGHT LACE', 'Focused 10 kHz hiss control. A little air. Full goth.'],
+  mother: ['MOTHER TITTY / MERCY ME', 'One MERCY knob. Selective de-essing. Have mercy on your mix.']
 };
 const tabs = [...document.querySelectorAll('[data-skin]')];
 function selectCharacter(skin, focus = false) {

@@ -35,3 +35,15 @@ On 2026-10-07 the user selected the supplied CRT-only Windows banner, without th
 AU/VST3 download: https://github.com/tomislavrupic/Titty-Tweeter/releases/download/notarized-2026-10-27/Titty-Tweeter-1.6.0-macOS-arm64-Notarized-2026-10-27.zip
 
 This release contains the signed, Apple-notarized plugin bundles with stapled tickets. Standalone apps are not part of this Mac plugin ZIP. Save your session, back up previous copies, install whole bundles and restart/rescan your DAW. Existing Windows downloads and artwork remain available.
+
+## Mother Titty in 1.7.0
+
+Eighth skin, illustrated black-leather/ivory/chrome hardware, main MERCY knob and
+a native happy-to-angry portrait following measured reduction. Thirteen factory
+programs. Previous automation and v1–v4 sessions remain supported.
+
+The 1.7.0 Mac ZIP includes Developer ID signed AU/VST3/standalone bundles; it is
+not Apple notarized. The previous notarized 1.6.0 release remains available.
+Windows x64 VST3/standalone is unsigned. Complete corresponding source and
+verification accompany v1.7.0 in Releases. `assets/mother.webp` is an actual
+native screenshot. Mother announcement artwork is separate generated promotion.
