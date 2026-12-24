@@ -17,5 +17,6 @@
   "windowsSigning": "Unsigned",
   "macDownload": "https://github.com/tomislavrupic/Titty-Tweeter/releases/download/v1.7.0/Titty-Tweeter-1.7.0-macOS-arm64.zip",
   "windowsDownload": "https://github.com/tomislavrupic/Titty-Tweeter/releases/download/v1.7.0/Titty-Tweeter-1.7.0-Windows-x64.zip",
-  "macSHA256": "9c1859b707ca5ebff7821c36bf6351d228446ba3af3f173d17f787122c864a7e"
+  "macSHA256": "3741547457352a4ef0f6f0ad0aeb4bf8ce1cee1122740300a8f1baaabca72ddc",
+  "windowsSHA256": "32c9138bdeb6cb5986fa9d7ed5aebdd55cc1954a44774be2d1612b585d5bfeca"
 }
